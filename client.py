@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Клиент: отправляет несколько строк и печатает ответы сервера."""
 import socket
 import sys
