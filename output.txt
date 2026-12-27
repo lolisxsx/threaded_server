@@ -1,0 +1,34 @@
+=== Клиент alice ===
+alice <- #2: alice message 1
+alice <- #5: alice message 2
+alice <- #9: alice message 3
+
+=== Клиент bob ===
+bob <- #3: bob message 1
+bob <- #6: bob message 2
+bob <- #8: bob message 3
+
+=== Клиент carol ===
+carol <- #1: carol message 1
+carol <- #4: carol message 2
+carol <- #7: carol message 3
+
+=== Сервер ===
+Сервер слушает 127.0.0.1:5555 (Ctrl+C — остановка)
+[клиент 1] подключился
+[клиент 2] подключился
+[клиент 2] сообщение #1: carol message 1
+[клиент 1] сообщение #2: alice message 1
+[клиент 3] подключился
+[клиент 3] сообщение #3: bob message 1
+[клиент 2] сообщение #4: carol message 2
+[клиент 1] сообщение #5: alice message 2
+[клиент 3] сообщение #6: bob message 2
+[клиент 2] сообщение #7: carol message 3
+[клиент 3] сообщение #8: bob message 3
+[клиент 1] сообщение #9: alice message 3
+[клиент 2] отключился
+[клиент 1] отключился
+[клиент 3] отключился
+Остановка: новые соединения не принимаются
+Все потоки завершены. Обработано сообщений: 9

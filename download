@@ -1,0 +1,3 @@
+server
+server_tsan
+*.o
